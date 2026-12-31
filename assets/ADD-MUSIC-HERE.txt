@@ -1,0 +1,2 @@
+Place your permitted MP3 soundtrack in this folder and name it music.mp3.
+The website will read it from assets/music.mp3.
